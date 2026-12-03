@@ -56,6 +56,7 @@ export function VitalsSection({
         <div
           role="tablist"
           aria-label="Vital signs display mode"
+          data-guide="vitals-view-toggle"
           className="inline-flex items-center gap-1 rounded-full border border-white/80 bg-white/60 p-1 backdrop-blur-md"
         >
           <button

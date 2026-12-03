@@ -18,6 +18,7 @@ import {
 } from "@/app/lib/utils";
 import { usePractitioner } from "@/components/providers/PractitionerProvider";
 import { Avatar } from "@/components/ui/Avatar";
+import { GuideSearchBar } from "@/components/walkthrough/GuideSearchBar";
 
 export function TopHeader() {
   const { practitioners, activePractitioner, setActivePractitioner } =
@@ -67,21 +68,24 @@ export function TopHeader() {
 
   return (
     <header className="flex items-center justify-between gap-4 px-4 pt-5 pb-3 sm:px-6 lg:px-8">
-      {/* Global VISHWARTH Brand Lockup */}
+      {/* Left: Global VISHWARTH Brand Lockup */}
       <Link
         href="/"
-        className="flex items-baseline transition-opacity hover:opacity-90"
+        className="flex shrink-0 items-baseline transition-opacity hover:opacity-90"
       >
         <span className="text-lg font-extrabold tracking-wider text-slate-900">
           VISHWARTH
         </span>
-        <span className="ml-2 hidden text-xs font-medium text-slate-400 sm:inline">
+        <span className="ml-2 hidden text-xs font-medium text-slate-400 lg:inline">
           Practitioner Portal
         </span>
       </Link>
 
-      {/* Practitioner Avatar & Frosted Profile Popover */}
-      <div ref={popoverContainerRef} className="relative">
+      {/* Right: Guide AI Pill + Practitioner Profile Popover */}
+      <div className="flex items-center gap-2.5">
+        <GuideSearchBar />
+
+        <div ref={popoverContainerRef} className="relative shrink-0">
         <button
           type="button"
           onClick={() => setIsPopoverOpen((prev) => !prev)}
@@ -194,6 +198,7 @@ export function TopHeader() {
             ) : null}
           </div>
         ) : null}
+        </div>
       </div>
     </header>
   );

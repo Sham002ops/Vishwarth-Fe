@@ -360,6 +360,7 @@ export function AppointmentFormModal({
             </label>
             <select
               id="patientId"
+              data-guide="appt-patient-select"
               disabled={isSubmitting || patientsLoading}
               {...register("patientId")}
               className={cn(
@@ -399,6 +400,7 @@ export function AppointmentFormModal({
             <input
               id="description"
               type="text"
+              data-guide="appt-reason-input"
               placeholder="e.g. Hypertension Follow-up"
               disabled={isSubmitting}
               {...register("description")}
@@ -425,6 +427,7 @@ export function AppointmentFormModal({
             <input
               id="date"
               type="date"
+              data-guide="appt-date-input"
               disabled={isSubmitting}
               {...register("date")}
               className={cn(
@@ -550,6 +553,7 @@ export function AppointmentFormModal({
           </button>
           <button
             type="submit"
+            data-guide="appt-submit-btn"
             disabled={isSubmitting}
             className="flex h-10 items-center gap-2 rounded-full bg-[#0F6B54] px-5 text-xs font-semibold text-white shadow-[0_6px_18px_rgba(15,107,84,0.22)] transition hover:bg-[#0B5341] disabled:opacity-60 cursor-pointer"
           >

@@ -154,7 +154,11 @@ export function ScheduleCalendarGrid({
       : null;
 
   return (
-    <Card padding="none" className="overflow-hidden">
+    <Card
+      padding="none"
+      data-guide="schedule-calendar-grid"
+      className="overflow-hidden"
+    >
       {/* Toolbar */}
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/60 bg-white/40 px-5 py-3.5">
         <div className="flex items-center gap-2">
@@ -197,6 +201,7 @@ export function ScheduleCalendarGrid({
           <div
             role="tablist"
             aria-label="Schedule view mode"
+            data-guide="schedule-view-toggle"
             className="inline-flex items-center gap-1 rounded-full border border-white/80 bg-white/60 p-1"
           >
             {(["daily", "weekly"] as const).map((mode) => (

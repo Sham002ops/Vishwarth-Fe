@@ -208,6 +208,7 @@ export function PatientDirectory() {
             />
             <input
               type="text"
+              data-guide="patients-search-input"
               value={searchInput}
               onChange={(e) => {
                 setSearchInput(e.target.value);

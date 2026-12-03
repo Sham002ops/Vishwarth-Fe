@@ -399,6 +399,7 @@ export function AppointmentsView() {
           />
           <button
             type="button"
+            data-guide="btn-new-appointment"
             onClick={() => setIsCreateOpen(true)}
             className="inline-flex h-10 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-[#0F6B54] px-4 text-xs font-semibold text-white shadow-[0_6px_20px_rgba(15,107,84,0.22)] transition-colors hover:bg-[#0B5341] cursor-pointer"
           >
@@ -593,7 +594,11 @@ export function AppointmentsView() {
         </Card>
 
         {/* Right Compartment (5 cols): Appointment Requests */}
-        <Card padding="none" className="overflow-hidden xl:col-span-5">
+        <Card
+          padding="none"
+          data-guide="appointment-requests-panel"
+          className="overflow-hidden xl:col-span-5"
+        >
           <div className="flex items-center justify-between border-b border-amber-200/70 bg-amber-50/85 px-5 py-3.5">
             <div className="flex items-center gap-2.5">
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/90 text-amber-600">
@@ -685,6 +690,7 @@ export function AppointmentsView() {
                         <>
                           <button
                             type="button"
+                            data-guide="btn-approve-request"
                             onClick={() =>
                               void handleQuickStatusChange(
                                 appt,

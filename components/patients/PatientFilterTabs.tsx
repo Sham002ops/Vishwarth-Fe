@@ -40,6 +40,7 @@ export function PatientFilterTabs({
     <div
       role="tablist"
       aria-label="Filter patients"
+      data-guide="patients-filter-tabs"
       className="flex flex-wrap items-center gap-2"
     >
       {FILTER_TABS.map((tab) => {

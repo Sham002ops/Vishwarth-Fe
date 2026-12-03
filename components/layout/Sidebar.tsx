@@ -5,12 +5,12 @@ import { usePathname } from "next/navigation";
 import {
   CalendarCheck,
   CalendarDays,
-  HeartPulse,
   Home,
   UserCircle,
   Users,
 } from "lucide-react";
 import { cn } from "@/app/lib/utils";
+import { VishwarthLogo } from "@/components/ui/VishwarthLogo";
 
 interface NavItem {
   label: string;
@@ -66,9 +66,9 @@ export function Sidebar() {
           <Link
             href="/"
             aria-label="VISHWARTH Home"
-            className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-[#0F6B54] shadow-xs transition-transform hover:scale-105"
+            className="flex h-11 w-11 items-center justify-center rounded-2xl transition-transform hover:scale-105"
           >
-            <HeartPulse className="h-6 w-6" />
+            <VishwarthLogo className="h-10 w-10 shadow-xs rounded-xl" />
           </Link>
 
           <nav className="flex flex-col items-center gap-2.5">

@@ -109,3 +109,175 @@ body {
   -webkit-backdrop-filter: blur(24px);
   border-right: 1px solid rgb(203 213 225 / 0.8);
 }
+
+/* Driver.js dark-emerald clinical spotlight HUD */
+@keyframes vishwarthPopoverIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes vishwarthSpotlightPulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 3px rgba(16, 185, 129, 0.55),
+      0 0 22px rgba(16, 185, 129, 0.35);
+  }
+  50% {
+    box-shadow:
+      0 0 0 6px rgba(16, 185, 129, 0.28),
+      0 0 34px rgba(16, 185, 129, 0.55);
+  }
+}
+
+.driver-active-element {
+  animation: vishwarthSpotlightPulse 2s ease-in-out infinite;
+  border-radius: 12px;
+}
+
+.driver-popover.vishwarth-guide {
+  background: rgba(8, 24, 20, 0.94) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(52, 211, 153, 0.28) !important;
+  border-radius: 18px !important;
+  padding: 18px 20px !important;
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.06) inset !important;
+  color: #f8fafc !important;
+  max-width: 340px;
+  animation: vishwarthPopoverIn 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.driver-popover.vishwarth-guide .driver-popover-arrow-side-left.driver-popover-arrow {
+  border-left-color: rgba(8, 24, 20, 0.94) !important;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-arrow-side-right.driver-popover-arrow {
+  border-right-color: rgba(8, 24, 20, 0.94) !important;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-arrow-side-top.driver-popover-arrow {
+  border-top-color: rgba(8, 24, 20, 0.94) !important;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-arrow-side-bottom.driver-popover-arrow {
+  border-bottom-color: rgba(8, 24, 20, 0.94) !important;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-title {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  letter-spacing: -0.01em;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-description {
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  color: #cbd5e1 !important;
+  margin-top: 6px !important;
+}
+
+.driver-popover.vishwarth-guide .vishwarth-guide-hint {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  color: #6ee7b7;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-progress-text {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  color: #6ee7b7 !important;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-next-btn,
+.driver-popover.vishwarth-guide .driver-popover-done-btn {
+  background: #0f6b54 !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(52, 211, 153, 0.4) !important;
+  border-radius: 9999px !important;
+  padding: 6px 14px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  text-shadow: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  transition: background-color 150ms ease !important;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-next-btn:hover,
+.driver-popover.vishwarth-guide .driver-popover-done-btn:hover {
+  background: #10b981 !important;
+}
+
+.driver-popover.vishwarth-guide .vishwarth-kbd {
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 5px;
+  padding: 1px 5px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  font-family: inherit;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-prev-btn {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #e2e8f0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 9999px !important;
+  padding: 6px 12px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  text-shadow: none !important;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-prev-btn:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-close-btn {
+  color: #94a3b8 !important;
+}
+
+.driver-popover.vishwarth-guide .driver-popover-close-btn:hover {
+  color: #ffffff !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .driver-active-element,
+  .driver-popover.vishwarth-guide,
+  .vishwarth-drawer-in {
+    animation: none;
+  }
+}
+
+@keyframes vishwarthDrawerIn {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.vishwarth-drawer-in {
+  animation: vishwarthDrawerIn 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}

@@ -79,7 +79,11 @@ export function ScheduleMiniCalendar({
   return (
     <div className="space-y-4">
       {/* Monthly Mini-Calendar */}
-      <Card padding="md" className="space-y-3">
+      <Card
+        padding="md"
+        data-guide="schedule-mini-calendar"
+        className="space-y-3"
+      >
         <div className="flex items-center justify-between">
           <h2 className="text-sm font-bold text-slate-900">
             {format(selectedDate, "MMMM yyyy")}

@@ -45,7 +45,11 @@ export function MedicationsCard({
   );
 
   return (
-    <Card padding="none" className="flex flex-col overflow-hidden">
+    <Card
+      padding="none"
+      data-guide="medications-card"
+      className="flex flex-col overflow-hidden"
+    >
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/60 bg-white/35 px-5 py-4">
         <div className="flex items-center gap-2.5">
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-50 text-[#0F6B54]">

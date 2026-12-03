@@ -85,7 +85,10 @@ export function PatientDirectoryTable({
   onCreatePatient,
 }: PatientDirectoryTableProps) {
   return (
-    <div className="rounded-3xl border border-slate-300/85 bg-white/45 p-2.5 shadow-[0_2px_10px_rgba(15,23,42,0.04)] backdrop-blur-md sm:p-3">
+    <div
+      data-guide="patients-table"
+      className="rounded-3xl border border-slate-300/85 bg-white/45 p-2.5 shadow-[0_2px_10px_rgba(15,23,42,0.04)] backdrop-blur-md sm:p-3"
+    >
       {/* Header Row */}
       <div
         className={cn(
@@ -309,6 +312,7 @@ export function PatientDirectoryTable({
                   {patientId ? (
                     <Link
                       href={`/patients/${encodeURIComponent(patientId)}`}
+                      data-guide="patient-view-btn"
                       className="flex h-8 items-center gap-1 rounded-full border border-emerald-200/90 bg-emerald-50 px-3 text-xs font-semibold text-[#0F6B54] transition hover:bg-[#0F6B54] hover:text-white"
                     >
                       View

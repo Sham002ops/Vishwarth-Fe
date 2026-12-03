@@ -14,7 +14,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Clinical Practitioner Dashboard | HL7 FHIR R4",
+  title: {
+    default: "Vishwarth | Practitioner Portal",
+    template: "%s | Vishwarth",
+  },
   description:
     "Modern clinical practitioner dashboard for HL7 FHIR R4 patient management.",
 };

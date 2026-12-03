@@ -68,7 +68,10 @@ export function AppointmentDateStrip({
   }, [appointments]);
 
   return (
-    <div className="flex flex-col gap-2.5 rounded-2xl border border-slate-300/90 bg-white/85 px-4 py-3 shadow-[0_2px_10px_rgba(15,23,42,0.05)] backdrop-blur-xl sm:flex-row sm:items-center sm:justify-between">
+    <div
+      data-guide="appointment-date-strip"
+      className="flex flex-col gap-2.5 rounded-2xl border border-slate-300/90 bg-white/85 px-4 py-3 shadow-[0_2px_10px_rgba(15,23,42,0.05)] backdrop-blur-xl sm:flex-row sm:items-center sm:justify-between"
+    >
       <div className="flex items-center gap-2 shrink-0">
         <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-50 text-[#0F6B54]">
           <CalendarDays className="h-4 w-4" />

@@ -27,6 +27,7 @@ export function DashboardActionBar({
       <Button
         variant="primary"
         onClick={onRegisterClick}
+        data-guide="register-patient-btn"
         leftIcon={<UserPlus className="h-[15px] w-[15px]" />}
         className="h-10 shrink-0 whitespace-nowrap rounded-full bg-[#0F6B54] px-4 text-xs font-semibold shadow-[0_6px_20px_rgba(15,107,84,0.22)] hover:bg-[#0B5341]"
       >

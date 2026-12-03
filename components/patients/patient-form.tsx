@@ -199,6 +199,7 @@ export function PatientForm({
             id="givenName"
             type="text"
             placeholder="e.g. Jane Marie"
+            data-guide="patient-given-name"
             disabled={isSubmitting}
             {...register("givenName")}
             className={cn(
@@ -225,6 +226,7 @@ export function PatientForm({
             id="familyName"
             type="text"
             placeholder="e.g. Doe"
+            data-guide="patient-family-name"
             disabled={isSubmitting}
             {...register("familyName")}
             className={cn(
@@ -249,6 +251,7 @@ export function PatientForm({
           </label>
           <select
             id="gender"
+            data-guide="patient-gender"
             disabled={isSubmitting}
             {...register("gender")}
             className={cn(
@@ -281,6 +284,7 @@ export function PatientForm({
           <input
             id="birthDate"
             type="date"
+            data-guide="patient-birth-date"
             max={todayIso || undefined}
             disabled={isSubmitting}
             {...register("birthDate")}
@@ -321,6 +325,7 @@ export function PatientForm({
         ) : null}
         <button
           type="submit"
+          data-guide="patient-submit-btn"
           disabled={isSubmitting}
           className="flex h-10 items-center gap-2 rounded-full bg-[#0F6B54] px-5 text-xs font-semibold text-white shadow-[0_6px_18px_rgba(15,107,84,0.22)] transition hover:bg-[#0B5341] disabled:opacity-60 cursor-pointer"
         >
